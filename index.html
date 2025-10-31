@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studiu de Caz - GIT & GitHub</title>
+<style>
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f4f9;
+    margin: 0;
+    color: #333;
+}
+header {
+    background: linear-gradient(135deg, #24292f, #0366d6);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+header img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+h1, h2 { color: #0366d6; }
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 12px;
+    background: #0366d6;
+}
+nav button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #0366d6;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+nav button:hover {
+    background: #ffcc00;
+    color: black;
+}
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: none; /* ascuns implicit */
+}
+section img {
+    width: 80%;
+    max-width: 500px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+footer {
+    text-align: center;
+    background: #24292f;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo">
+    <h1>Studiu de Caz: GIT & GitHub</h1>
+    <p>Importanța colaborării eficiente în proiectele software</p>
+</header>
+
+<nav>
+    <button onclick="showPage('intro')">Introducere</button>
+    <button onclick="showPage('git')">Ce este GIT?</button>
+    <button onclick="showPage('github')">Ce este GitHub?</button>
+    <button onclick="showPage('avantaje')">Avantaje</button>
+    <button onclick="showPage('exemplu')">Exemplu practic</button>
+    <button onclick="showPage('concluzie')">Concluzie</button>
+</nav>
+
+<!-- SECȚIUNI -->
+<section id="intro">
+<h2>Introducere</h2>
+<p>Proiectele software moderne implică colaborare între mai mulți membri. GIT și GitHub permit gestionarea codului, versionarea și lucrul simultan fără conflicte.</p>
+<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" alt="Git Logo">
+</section>
+
+<section id="git">
+<h2>Ce este GIT?</h2>
+<p>GIT este un sistem de control al versiunilor creat de Linus Torvalds. Permite dezvoltatorilor să lucreze în paralel, păstrând un istoric complet al modificărilor.</p>
+<ul>
+<li>Urmărește fiecare modificare făcută în fișiere.</li>
+<li>Permite revenirea la versiuni anterioare.</li>
+<li>Facilitează colaborarea între membri echipei.</li>
+</ul>
+
+<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" alt="Git Logo">
+</section>
+
+<section id="github">
+<h2>Ce este GitHub?</h2>
+<p>GitHub este o platformă online care găzduiește repository-urile GIT. Permite partajarea codului, revizuirea modificărilor și colaborarea în echipă.</p>
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo">
+</section>
+
+<section id="avantaje">
+<h2>Avantaje</h2>
+<ul>
+<li>Lucru simultan între membrii echipei.</li>
+<li>Istoric clar al modificărilor și autorilor.</li>
+<li>Revenire ușoară la versiuni anterioare.</li>
+<li>Transparență și organizare.</li>
+<li>Colaborare globală în timp real.</li>
+</ul>
+</section>
+
+<section id="exemplu">
+<h2>Exemplu practic</h2>
+<ol>
+<li>Crearea repository-ului principal.</li>
+<li>Clonarea repository-ului de către colegi.</li>
+<li>Crearea de branch-uri pentru modificări.</li>
+<li>Trimiterea unui pull request.</li>
+<li>Unificarea codului în branch-ul main.</li>
+</ol>
+</section>
+
+<section id="concluzie">
+<h2>Concluzie</h2>
+<p>GIT și GitHub sunt instrumente esențiale în lucrul colaborativ modern, oferind control, transparență și eficiență în dezvoltarea proiectelor software.</p>
+<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" alt="Git Logo">
+
+</section>
+
+<footer>
+<p>© 2025 Studiu de caz realizat de [Numele tău] | Colegiu IT</p>
+</footer>
+
+<script>
+// Funcția care arată secțiunea dorită și ascunde restul
+function showPage(id) {
+    const sections = document.querySelectorAll('section');
+    sections.forEach(sec => sec.style.display = 'none'); // ascunde toate
+    document.getElementById(id).style.display = 'block'; // arată secțiunea dorită
+}
+// La încărcare, afișează introducerea
+showPage('intro');
+</script>
+
+</body>
+</html>
